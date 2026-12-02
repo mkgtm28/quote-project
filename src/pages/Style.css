@@ -18,7 +18,7 @@ body {
 
     text-align: center;
 
-    background-image: url(src/images/image.jpg);
+    background-image: url(../images/image.jpg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
