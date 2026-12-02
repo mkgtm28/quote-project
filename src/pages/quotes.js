@@ -2,6 +2,66 @@
 
 const quotes = [
     {
+        quote: "Dream, dream, dream. Dreams transform into thoughts and thoughts result in action.",
+        person: "Dr. A. P. J. Abdul Kalam"
+    },
+    {
+        quote: "Arise, awake, and stop not until the goal is reached.",
+        person: "Swami Vivekananda"
+    },
+    {
+        quote: "You must be the change you wish to see in the world.",
+        person: "Mahatma Gandhi"
+    },
+    {
+        quote: "Strength does not come from physical capacity. It comes from an indomitable will.",
+        person: "Mahatma Gandhi"
+    },
+    {
+        quote: "Take risks in your life. If you win, you can lead; if you lose, you can guide.",
+        person: "Swami Vivekananda"
+    },
+    {
+        quote: "Excellence is a continuous process and not an accident.",
+        person: "Dr. A. P. J. Abdul Kalam"
+    },
+    {
+        quote: "A person who never made a mistake never tried anything new.",
+        person: "Albert Einstein"
+    },
+    {
+        quote: "The future depends on what you do today.",
+        person: "Mahatma Gandhi"
+    },
+    {
+        quote: "Be the servant while leading. Be unselfish. Have infinite patience.",
+        person: "Swami Vivekananda"
+    },
+    {
+        quote: "Small aim is a crime; have great aim.",
+        person: "Dr. A. P. J. Abdul Kalam"
+    },
+    {
+        quote: "Swaraj is my birthright and I shall have it.",
+        person: "Bal Gangadhar Tilak"
+    },
+    {
+        quote: "In a gentle way, you can shake the world.",
+        person: "Mahatma Gandhi"
+    },
+    {
+        quote: "Faith is the bird that feels the light when the dawn is still dark.",
+        person: "Rabindranath Tagore"
+    },
+    {
+        quote: "Freedom is not given, it is taken.",
+        person: "Subhas Chandra Bose"
+    },
+    {
+        quote: "Where the mind is without fear and the head is held high.",
+        person: "Rabindranath Tagore"
+    },
+    {
         quote: `"It always seems impossible until it's done."`,
         person: "Nelson Mandela"
     },
